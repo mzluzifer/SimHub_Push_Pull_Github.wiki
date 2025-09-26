@@ -1,4 +1,4 @@
-Welcome to the SimHub_Push_Pull_Github wiki!
+Welcome to the WIKI Page of the Git-Sync Plugin for SimHub!
 
 *First of all: THANK YOU THAT YOU USE MY PLUGIN! ❤️*
 
